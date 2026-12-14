@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Rahulkumar P. Jadav, Marwadi University</title>
+<meta name="description" content="Academic website of Dr. Rahulkumar P. Jadav: DFT calculations, 2D materials and battery electrodes.">
+<style>
+:root { --bg:#fff; --text:#16181d; --muted:#565d6b; --accent:#143f8f; --line:#dde2ec; color-scheme:light dark; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#10131a; --text:#e8eaf0; --muted:#a6adbd; --accent:#8fb2ff; --line:#2a3040; }
+}
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:var(--bg); color:var(--text); font:1.05rem/1.7 "Source Serif 4", Georgia, serif; }
+.wrap { max-width:44rem; margin:0 auto; padding:0 1.25rem; }
+a { color:var(--accent); text-underline-offset:3px; }
+a:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+nav { display:flex; flex-wrap:wrap; gap:.25rem 1.25rem; padding-top:1.5rem; font-size:.95rem; }
+nav a { text-decoration:none; }
+header { display:flex; gap:2rem; align-items:center; padding:4rem 0; }
+.photo { flex:0 0 9rem; width:9rem; height:11rem; object-fit:cover; border:1px solid var(--line); display:grid; place-items:center; color:var(--muted); }
+h1 { font-size:2.2rem; line-height:1.2; color:var(--accent); margin-bottom:.5rem; }
+h2 { font-size:1.4rem; color:var(--accent); margin-bottom:1rem; }
+section { padding:2.5rem 0; border-top:1px solid var(--line); }
+.muted { color:var(--muted); }
+ul, ol { padding-left:1.5rem; }
+li { margin-bottom:.8rem; overflow-wrap:anywhere; }
+footer { padding:2rem 0; font-size:.9rem; color:var(--muted); }
+body { font-family:"Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; }
+.wrap { max-width:56rem; }
+nav { justify-content:flex-end; padding-bottom:1rem; border-bottom:1px solid var(--line); }
+nav a { font-weight:600; }
+header { padding:3rem 0; }
+.photo { display:block; flex:0 0 11rem; width:11rem; height:13rem; border-radius:8px; }
+.links { display:flex; flex-wrap:wrap; gap:.6rem; margin-top:1rem; }
+.links a { border:1px solid var(--accent); border-radius:6px; padding:.25rem .8rem; font-size:.9rem; text-decoration:none; }
+h2 { border-left:4px solid var(--accent); padding-left:.7rem; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(15rem,1fr)); gap:1.25rem; }
+figure { border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+figure img { display:block; width:100%; aspect-ratio:4/3; object-fit:contain; background:#fff; }
+figcaption { padding:.8rem 1rem; font-size:.95rem; }
+@media (max-width:34rem) {
+  header { flex-direction:column; align-items:flex-start; padding:2.5rem 0; }
+  h1 { font-size:1.8rem; }
+}
+.grid { display:flex; grid-template-columns:none; overflow-x:auto; scroll-snap-type:x mandatory; scroll-behavior:smooth; position:relative; }
+.grid figure { flex:0 0 100%; scroll-snap-align:start; }
+.grid figure img { aspect-ratio:16/9; }
+.controls { display:flex; justify-content:center; gap:.75rem; margin-top:1rem; }
+.controls button { font:inherit; color:var(--accent); background:none; border:1px solid var(--accent); border-radius:6px; padding:.3rem 1rem; cursor:pointer; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<nav aria-label="Main">
+  <a href="#home">Home</a>
+  <a href="#research">Research</a>
+  <a href="#highlights">Highlights</a>
+  <a href="#publications">Publications</a>
+  <a href="#teaching">Teaching</a>
+  <a href="#cv">CV</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header id="home">
+  <!-- YOUR PHOTO: upload a file named photo.jpg -->
+  <img class="photo" src="photo.jpg" alt="Dr. Rahulkumar P. Jadav">
+  <div>
+    <h1>Dr. Rahulkumar P. Jadav</h1>
+    <p>Assistant Professor, Department of Electronics and Communication Engineering, Marwadi University, Rajkot, Gujarat, India</p>
+    <p class="muted">I work on DFT calculations, 2D materials and battery electrodes, and teach Engineering Physics to B.Tech students.</p>
+    <p class="links"><a href="https://scholar.google.com/citations?user=V7MQ36sAAAAJ&amp;hl=en">Google Scholar</a><a href="https://orcid.org/0000-0002-0931-882X">ORCID</a><a href="https://www.scopus.com/authid/detail.uri?authorId=57570956500">Scopus</a></p>
+  </div>
+</header>
+
+<main>
+<section id="research">
+  <h2>Research</h2>
+  <ul>
+    <li>Density functional theory (DFT) calculations</li>
+    <li>Two-dimensional (2D) materials</li>
+    <li>Battery electrode materials</li>
+  </ul>
+</section>
+
+<section id="highlights">
+  <h2>Research Highlights</h2>
+  <!-- Upload research1.jpg, research2.jpg, research3.jpg.
+       To add more, copy one <figure>...</figure> block. -->
+  <div class="grid">
+    <figure>
+      <img src="research1.jpg" alt="DFT calculations figure">
+      <figcaption><strong>DFT calculations</strong><br>[One line about this figure]</figcaption>
+    </figure>
+    <figure>
+      <img src="research2.jpg" alt="2D materials figure">
+      <figcaption><strong>2D materials</strong><br>[One line about this figure]</figcaption>
+    </figure>
+    <figure>
+      <img src="research3.jpg" alt="Battery electrodes figure">
+      <figcaption><strong>Battery electrodes</strong><br>[One line about this figure]</figcaption>
+    </figure>
+  </div>
+  <div class="controls">
+    <button type="button" id="prev">‹ Previous</button>
+    <button type="button" id="pause">Pause</button>
+    <button type="button" id="next">Next ›</button>
+  </div>
+</section>
+
+<section id="publications">
+  <h2>Publications</h2>
+  <!-- ADD A NEW PAPER: copy one whole <li>...</li> block and paste it
+       at the TOP of this list. Numbering updates by itself. -->
+  <ol reversed>
+    <li>[Authors]. “[Title of newest paper].” <em>[Journal]</em>, [Year]. <a href="https://doi.org/[DOI]">DOI</a></li>
+    <li>[Authors]. “[Title 11].” <em>[Journal]</em>, [Year]. <a href="https://doi.org/[DOI]">DOI</a></li>
+    <li>[Authors]. “[Title 10].” <em>[Journal]</em>, [Year]. <a href="https://doi.org/[DOI]">DOI</a></li>
+    <li>[Authors]. “[Title 9].” <em>[Journal]</em>, [Year]. <a href="https://doi.org/[DOI]">DOI</a></li>
+    <li>[Authors]. “[Title 8].” <em>[Journal]</em>, [Year]. <a href="https://doi.org/[DOI]">DOI</a></li>
+    <li>[Authors]. “[Title 7].” <em>[Journal]</em>, [Year]. <a href="https://doi.org/[DOI]">DOI</a></li>
+    <li>[Authors]. “[Title 6].” <em>[Journal]</em>, [Year]. <a href="https://doi.org/[DOI]">DOI</a></li>
+    <li>[Authors]. “[Title 5].” <em>[Journal]</em>, [Year]. <a href="https://doi.org/[DOI]">DOI</a></li>
+    <li>[Authors]. “[Title 4].” <em>[Journal]</em>, [Year]. <a href="https://doi.org/[DOI]">DOI</a></li>
+    <li>[Authors]. “[Title 3].” <em>[Journal]</em>, [Year]. <a href="https://doi.org/[DOI]">DOI</a></li>
+    <li>[Authors]. “[Title 2].” <em>[Journal]</em>, [Year]. <a href="https://doi.org/[DOI]">DOI</a></li>
+    <li>[Authors]. “[Title of oldest paper].” <em>[Journal]</em>, [Year]. <a href="https://doi.org/[DOI]">DOI</a></li>
+  </ol>
+</section>
+
+<section id="teaching">
+  <h2>Teaching</h2>
+  <p>Engineering Physics, B.Tech (all branches)</p>
+  <ul>
+    <li><a href="syllabus.pdf">Syllabus (PDF)</a></li>
+    <li><a href="[notes link]">Lecture notes</a></li>
+  </ul>
+</section>
+
+<section id="cv">
+  <h2>CV</h2>
+  <p><a href="cv.pdf" download>Download my CV (PDF)</a></p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: <a href="mailto:[email]">[email]</a></p>
+  <ul>
+    <li><a href="https://scholar.google.com/citations?user=V7MQ36sAAAAJ&amp;hl=en">Google Scholar</a></li>
+    <li><a href="https://orcid.org/0000-0002-0931-882X">ORCID</a></li>
+    <li><a href="https://www.scopus.com/authid/detail.uri?authorId=57570956500">Scopus</a></li>
+  </ul>
+</section>
+</main>
+
+<footer>© 2026 Dr. Rahulkumar P. Jadav</footer>
+
+</div>
+<script>
+const track = document.querySelector('.grid');
+const slides = track.querySelectorAll('figure');
+const pauseButton = document.getElementById('pause');
+const DELAY = 4000; // 4 seconds
+let timer, paused = false;
+function move(step) {
+  const current = Math.round(track.scrollLeft / (slides[0].offsetWidth + 20));
+  const next = (current + step + slides.length) % slides.length;
+  track.scrollTo({ left: slides[next].offsetLeft });
+}
+function restart() {
+  clearInterval(timer);
+  if (!paused) timer = setInterval(() => move(1), DELAY);
+}
+document.getElementById('prev').onclick = () => { move(-1); restart(); };
+document.getElementById('next').onclick = () => { move(1); restart(); };
+pauseButton.onclick = () => {
+  paused = !paused;
+  pauseButton.textContent = paused ? 'Play' : 'Pause';
+  restart();
+};
+track.addEventListener('pointerdown', () => clearInterval(timer));
+['pointerup', 'pointercancel', 'touchend'].forEach(e => track.addEventListener(e, restart));
+restart();
+</script>
+</body>
+</html>

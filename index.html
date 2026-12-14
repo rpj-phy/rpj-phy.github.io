@@ -6,53 +6,43 @@
 <title>Dr. Rahulkumar P. Jadav, Marwadi University</title>
 <meta name="description" content="Academic website of Dr. Rahulkumar P. Jadav: DFT calculations, 2D materials and battery electrodes.">
 <style>
-:root { --bg:#fff; --text:#16181d; --muted:#565d6b; --accent:#143f8f; --line:#dde2ec; color-scheme:light dark; }
-@media (prefers-color-scheme: dark) {
-  :root { --bg:#10131a; --text:#e8eaf0; --muted:#a6adbd; --accent:#8fb2ff; --line:#2a3040; }
-}
+:root { --bg:#f3f5f9; --card:#fff; --text:#1c2433; --muted:#5a6478; --accent:#143f8f; --line:#e1e6ef; color-scheme:light; }
 * { box-sizing:border-box; margin:0; padding:0; }
-body { background:var(--bg); color:var(--text); font:1.05rem/1.7 "Source Serif 4", Georgia, serif; }
-.wrap { max-width:44rem; margin:0 auto; padding:0 1.25rem; }
+html { scroll-behavior:smooth; scroll-padding-top:4.5rem; }
+body { background:var(--bg); color:var(--text); font:1rem/1.7 "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; }
+.wrap { max-width:60rem; margin:0 auto; padding:0 1rem; }
 a { color:var(--accent); text-underline-offset:3px; }
-a:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
-nav { display:flex; flex-wrap:wrap; gap:.25rem 1.25rem; padding-top:1.5rem; font-size:.95rem; }
-nav a { text-decoration:none; }
-header { display:flex; gap:2rem; align-items:center; padding:4rem 0; }
-.photo { flex:0 0 9rem; width:9rem; height:11rem; object-fit:cover; border:1px solid var(--line); display:grid; place-items:center; color:var(--muted); }
-h1 { font-size:2.2rem; line-height:1.2; color:var(--accent); margin-bottom:.5rem; }
-h2 { font-size:1.4rem; color:var(--accent); margin-bottom:1rem; }
-section { padding:2.5rem 0; border-top:1px solid var(--line); }
+a:focus-visible, button:focus-visible { outline:3px solid #e0a526; outline-offset:2px; }
+nav { position:sticky; top:0; z-index:5; display:flex; flex-wrap:wrap; justify-content:center; gap:.25rem 1.5rem; padding:.8rem 1rem; background:var(--card); border-bottom:1px solid var(--line); }
+nav a { text-decoration:none; font-weight:600; font-size:.95rem; }
+header { display:flex; gap:2rem; align-items:center; margin:1.5rem 0; padding:2.5rem; border-radius:14px; color:#fff; background:linear-gradient(135deg,#0c2559,#1d55b8); }
+.photo { flex:0 0 11rem; width:11rem; height:13rem; object-fit:cover; border-radius:10px; border:4px solid #fff; }
+h1 { font-size:2.1rem; line-height:1.2; margin-bottom:.6rem; }
+header .muted { color:#d5e0f7; margin-top:.5rem; }
+.links { display:flex; flex-wrap:wrap; gap:.6rem; margin-top:1.2rem; }
+.links a { background:#fff; border-radius:6px; padding:.3rem .9rem; font-size:.9rem; font-weight:600; text-decoration:none; }
+section { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:2rem; margin-bottom:1.5rem; box-shadow:0 4px 14px rgba(20,40,80,.06); }
+h2 { font-size:1.35rem; color:var(--accent); border-left:4px solid var(--accent); padding-left:.7rem; margin-bottom:1.25rem; }
 .muted { color:var(--muted); }
 ul, ol { padding-left:1.5rem; }
-li { margin-bottom:.8rem; overflow-wrap:anywhere; }
-footer { padding:2rem 0; font-size:.9rem; color:var(--muted); }
-body { font-family:"Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; }
-.wrap { max-width:56rem; }
-nav { justify-content:flex-end; padding-bottom:1rem; border-bottom:1px solid var(--line); }
-nav a { font-weight:600; }
-header { padding:3rem 0; }
-.photo { display:block; flex:0 0 11rem; width:11rem; height:13rem; border-radius:8px; }
-.links { display:flex; flex-wrap:wrap; gap:.6rem; margin-top:1rem; }
-.links a { border:1px solid var(--accent); border-radius:6px; padding:.25rem .8rem; font-size:.9rem; text-decoration:none; }
-h2 { border-left:4px solid var(--accent); padding-left:.7rem; }
-.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(15rem,1fr)); gap:1.25rem; }
-figure { border:1px solid var(--line); border-radius:8px; overflow:hidden; }
-figure img { display:block; width:100%; aspect-ratio:4/3; object-fit:contain; background:#fff; }
-figcaption { padding:.8rem 1rem; font-size:.95rem; }
-@media (max-width:34rem) {
-  header { flex-direction:column; align-items:flex-start; padding:2.5rem 0; }
-  h1 { font-size:1.8rem; }
-}
-.grid { display:flex; grid-template-columns:none; overflow-x:auto; scroll-snap-type:x mandatory; scroll-behavior:smooth; position:relative; }
-.grid figure { flex:0 0 100%; scroll-snap-align:start; }
-.grid figure img { aspect-ratio:16/9; }
+li { margin-bottom:.9rem; overflow-wrap:anywhere; }
+.grid { display:flex; gap:20px; overflow-x:auto; scroll-snap-type:x mandatory; scroll-behavior:smooth; position:relative; }
+figure { flex:0 0 100%; scroll-snap-align:start; border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+figure img { display:block; width:100%; aspect-ratio:16/9; object-fit:contain; background:#fff; }
+figcaption { padding:.8rem 1rem; text-align:center; border-top:1px solid var(--line); }
 .controls { display:flex; justify-content:center; gap:.75rem; margin-top:1rem; }
-.controls button { font:inherit; color:var(--accent); background:none; border:1px solid var(--accent); border-radius:6px; padding:.3rem 1rem; cursor:pointer; }
+.controls button { font:inherit; color:var(--accent); background:var(--card); border:1px solid var(--accent); border-radius:6px; padding:.3rem 1rem; cursor:pointer; }
+footer { text-align:center; padding:1.5rem 0 2rem; font-size:.9rem; color:var(--muted); }
+@media (max-width:36rem) {
+  header { flex-direction:column; text-align:center; padding:1.75rem 1.25rem; }
+  .links { justify-content:center; }
+  h1 { font-size:1.7rem; }
+  section { padding:1.25rem; }
+  nav { position:static; gap:.25rem 1rem; }
+}
 </style>
 </head>
 <body>
-<div class="wrap">
-
 <nav aria-label="Main">
   <a href="#home">Home</a>
   <a href="#research">Research</a>
@@ -62,6 +52,8 @@ figcaption { padding:.8rem 1rem; font-size:.95rem; }
   <a href="#cv">CV</a>
   <a href="#contact">Contact</a>
 </nav>
+<div class="wrap">
+
 
 <header id="home">
   <!-- YOUR PHOTO: upload a file named photo.jpg -->
@@ -86,20 +78,20 @@ figcaption { padding:.8rem 1rem; font-size:.95rem; }
 
 <section id="highlights">
   <h2>Research Highlights</h2>
-  <!-- Upload research1.jpg, research2.jpg, research3.jpg.
+  <!-- Upload research1.png, research2.png, research3.png.
        To add more, copy one <figure>...</figure> block. -->
   <div class="grid">
     <figure>
-      <img src="research1.png" alt="DFT calculations figure">
-      <figcaption><strong>MXene Electrode as Li-S Batteries</strong><br></figcaption>
+      <img src="research1.png" alt="MXene Electrodes for Li–S Batteries">
+      <figcaption><strong>MXene Electrodes for Li–S Batteries</strong></figcaption>
     </figure>
     <figure>
-      <img src="research2.png" alt="2D materials figure">
-      <figcaption><strong>Janus Electrode as Li, Na, Ca-ion Batteries</strong><br></figcaption>
+      <img src="research2.png" alt="Janus Electrodes for Li-, Na- and Ca-Ion Batteries">
+      <figcaption><strong>Janus Electrodes for Li-, Na- and Ca-Ion Batteries</strong></figcaption>
     </figure>
     <figure>
-      <img src="research3.png" alt="Battery electrodes figure">
-      <figcaption><strong>MBene Electrode as Li, Na, Ca-ion Batteries</strong><br></figcaption>
+      <img src="research3.png" alt="MBene Electrodes for Metal-Ion Batteries">
+      <figcaption><strong>MBene Electrodes for Metal-Ion Batteries</strong></figcaption>
     </figure>
   </div>
   <div class="controls">
